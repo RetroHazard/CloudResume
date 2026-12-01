@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { LoadingSkeleton } from '../utils/useJsonData';
 
-// GitHub-style contribution calendar, merged across two accounts. Unlike the
+// GitHub-style contribution calendar, merged across two accounts: the total
+// and every cell count both, but the account names aren't shown. Unlike the
 // other panels this data is fetched at runtime rather than bundled: the
 // scheduled updateContributions Lambda rewrites data/contributions.json in S3
 // on an interval, so the heatmap stays current without redeploying the site.
@@ -46,7 +47,6 @@ function useContributions() {
 }
 
 const LEVEL_BG = ['#0e2129', 'rgba(46,224,138,0.22)', 'rgba(46,224,138,0.44)', 'rgba(46,224,138,0.70)', '#2ee08a'];
-const ACCOUNT_SWATCH = ['var(--color-neon)', 'var(--color-glow)'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
@@ -88,8 +88,6 @@ export default function GithubHeatmap() {
         months.push(null);
     }
 
-    const accounts = data.accounts ?? [];
-
     return (
         <figure className='flex w-full flex-col gap-3'>
             <figcaption className='font-mono text-[0.62rem] tracking-[0.2em] text-neon uppercase'>
@@ -99,26 +97,8 @@ export default function GithubHeatmap() {
                 <span className='font-heading text-2xl font-extrabold tracking-wide text-content-header uppercase'>
                     <span className='text-neon'>{data.total.toLocaleString()}</span> contributions
                 </span>
-                <span className='font-mono text-[0.68rem] text-content-accent'>
-                    last year · personal + work, combined
-                </span>
+                <span className='font-mono text-[0.68rem] text-content-accent'>last year</span>
             </div>
-            {accounts.length > 0 && (
-                <div className='flex flex-wrap gap-2'>
-                    {accounts.map((a, i) => (
-                        <span
-                            key={a}
-                            className='inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary-800/60 px-2.5 py-1 font-mono text-[0.62rem] text-content-accent'
-                        >
-                            <span
-                                className='h-2 w-2 rounded-[2px]'
-                                style={{ background: ACCOUNT_SWATCH[i % ACCOUNT_SWATCH.length] }}
-                            />
-                            @{a}
-                        </span>
-                    ))}
-                </div>
-            )}
 
             <div className='gh-wrap'>
                 <div className='gh-cal'>
