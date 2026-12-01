@@ -6,11 +6,11 @@
             "location": "Tokyo, Japan (Remote)",
             "type": "Contract",
             "start": "2025-09",
-            "end": "---",
+            "end": "2026-11",
             "logo": "./images/logos/companies/bitmex.png",
             "website": "https://bitmex.com/",
             "details": [
-                "Owned Terraform-managed Okta infrastructure, driving architecture decisions across SSO, SAML, OIDC, and SCIM provisioning through ~85 merged pull requests and ~115 code reviews over 12 months.",
+                "Owned Terraform-managed Okta infrastructure, driving architecture decisions across SSO, SAML, OIDC, and SCIM provisioning through ~90 merged pull requests and ~120 code reviews over a 15 month tenure.",
                 "Produced the identity-provider gap analysis (access certification, breakglass, IaC maturity, admin tooling) behind the security team's recommendation to retain Okta as the workforce identity provider.",
                 "Ran quarterly access-certification campaigns across cloud and Kubernetes (RBAC) environments, and replaced standing production admin access with just-in-time privileged access through approval-gated Okta Access Request breakglass catalogues, expanded from a limited proof of concept to 50+ items with automated or human-in-the-loop approval gates by criticality.",
                 "Built an internal fleet management platform and frontend (Go API, React SPA, OIDC/RBAC, Kubernetes/EKS) for North Pole Security's Santa binary-authorization agent with Airbnb's Rudolph sync backend.",

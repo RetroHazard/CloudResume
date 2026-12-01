@@ -29,11 +29,12 @@ afterEach(() => {
 });
 
 describe('GithubHeatmap', () => {
-    test('renders the combined total and both account labels', async () => {
+    test('renders the combined total without account labels', async () => {
         render(<GithubHeatmap />);
         expect(await screen.findByText('1,234')).toBeInTheDocument();
-        expect(screen.getByText('@RetroHazard')).toBeInTheDocument();
-        expect(screen.getByText('@BitMEX-abracken')).toBeInTheDocument();
+        expect(screen.queryByText(/@RetroHazard/)).toBeNull();
+        expect(screen.queryByText(/@BitMEX-abracken/)).toBeNull();
+        expect(screen.queryByText(/personal \+ work/)).toBeNull();
         expect(fetch).toHaveBeenCalledWith('/data/contributions.json', expect.anything());
     });
 
