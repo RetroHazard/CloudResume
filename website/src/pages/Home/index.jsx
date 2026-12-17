@@ -24,7 +24,7 @@ function Home() {
                 // header badge and the trains on the background map.
                 right={<ServiceStatusPill />}
             >
-                <div className='flex flex-col gap-6 sm:flex-row sm:items-start'>
+                <div className='flex flex-col gap-6 lg:flex-row lg:items-start'>
                     {/* ID pass card */}
                     <div className='flex flex-col items-center gap-4'>
                         <div className='relative rounded-lg border border-border bg-secondary-800/60 p-2'>
@@ -41,10 +41,11 @@ function Home() {
                             </p>
                         </div>
                         <SocialLinks />
+                        <CvDownloadButton className='w-full max-w-xs px-3 whitespace-nowrap' />
                     </div>
 
                     {/* Board readout */}
-                    <div className='flex w-full flex-col gap-5'>
+                    <div className='@container flex w-full flex-col gap-5'>
                         <div className='flex flex-col gap-1'>
                             <span className='font-mono text-[0.62rem] font-semibold tracking-[0.2em] text-glow uppercase'>
                                 ● Now Arriving
@@ -66,7 +67,7 @@ function Home() {
                             <span className='font-mono text-[0.6rem] font-semibold tracking-[0.16em] text-glow uppercase'>
                                 Now Boarding →
                             </span>
-                            <p className='mb-0 font-heading text-lg font-bold tracking-wide text-neon uppercase sm:text-xl'>
+                            <p className='mb-0 font-heading text-[clamp(0.875rem,5cqi,1.125rem)] font-bold tracking-wide text-balance text-neon uppercase'>
                                 {personalData.jobTitle}
                             </p>
                         </div>
@@ -90,8 +91,6 @@ function Home() {
                                 </div>
                             </div>
                         )}
-
-                        <CvDownloadButton />
                     </div>
                 </div>
 
