@@ -13,7 +13,7 @@
                 "Built a real-time collaborative pixel canvas on an unbounded world stored as sparse tiles, with an in-browser studio for drawing and placing still images and GIFs that keeps drafts local until publish, then streams accepted changes to every viewer over WebSockets.",
                 "Implemented free public painting alongside paid pixel rentals for protected still artwork and animated GIFs through Stripe Checkout, with ownership granted only by verified payment webhooks and pending and confirmed effects tracked separately.",
                 "Shipped community features including artist profiles, a leaderboard, shareable view and region links, a newsroom, and artwork reporting reviewed by staff with automated image scanning, behind Amazon Cognito sign-in with Google federation.",
-                "Runs on AWS behind CloudFront and WAF, with containerized Next.js and Fastify services, PostgreSQL, Redis, and S3, all provisioned with Terraform alongside the Stripe catalog and Google Workspace configuration."
+                "Deployed to AWS behind CloudFront and WAF with no public origin, provisioned entirely in Terraform across AWS, Stripe, and Google Workspace, and released through a keyless GitHub Actions pipeline using OIDC-federated least-privilege roles, reviewer-approved plans, and post-deploy smoke tests."
             ],
             "links": [
                 {
