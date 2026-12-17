@@ -1,6 +1,65 @@
 {
     "Experience": [
         {
+            "company": "DotMural",
+            "job_title": "Founder",
+            "location": "Tokyo, Japan",
+            "type": "Self-Employed",
+            "start": "2026-07",
+            "end": "---",
+            "logo": "./images/logos/companies/dotmural.png",
+            "website": "https://dotmural.io/",
+            "details": [
+                "Founded DotMural, a collaborative pixel-mural platform where anyone can paint a shared, ever-growing canvas for free or rent pixels to protect still artwork and publish animated GIFs, and own the venture end to end as sole developer, from product and design system through payments, community policy, and operations.",
+                "Architected the platform as a TypeScript monorepo of a Next.js frontend, a Fastify API with real-time WebSocket synchronization, and a shared package for the wire protocol and pricing rules, with Redis holding the live board and PostgreSQL owning accounts, reservations, and orders.",
+                "Built payments on Stripe so that only verified, provider-confirmed events grant pixel ownership, never a browser redirect, and sign-in on Amazon Cognito with Google federation and passkey-protected staff access.",
+                "Took the service to production on AWS with a zero-trust edge: CloudFront and WAF are the only path in, reaching containerized ECS services through a private VPC origin with no public endpoint, backed by RDS PostgreSQL, ElastiCache, S3, SES, and Rekognition-assisted moderation.",
+                "Codified AWS, Stripe, and Google Workspace as isolated Terraform root modules, each with its own state, and built a keyless CI/CD pipeline in which GitHub Actions assumes least-privilege plan and apply roles through OIDC, deploys only commits that pass unit, integration, and Playwright end-to-end suites, applies exactly the reviewer-approved saved plan, and smoke-tests the live edge after every release."
+            ],
+            "technologies": [
+                {
+                    "name": "TypeScript",
+                    "logo": "simple-icons:typescript",
+                    "website": "https://www.typescriptlang.org/"
+                },
+                {
+                    "name": "Next.js",
+                    "logo": "simple-icons:nextdotjs",
+                    "website": "https://nextjs.org/"
+                },
+                {
+                    "name": "Fastify",
+                    "logo": "simple-icons:fastify",
+                    "website": "https://fastify.dev/"
+                },
+                {
+                    "name": "PostgreSQL",
+                    "logo": "simple-icons:postgresql",
+                    "website": "https://www.postgresql.org/"
+                },
+                {
+                    "name": "Redis",
+                    "logo": "simple-icons:redis",
+                    "website": "https://redis.io/"
+                },
+                {
+                    "name": "Stripe",
+                    "logo": "simple-icons:stripe",
+                    "website": "https://stripe.com/"
+                },
+                {
+                    "name": "AWS",
+                    "logo": "simple-icons:amazonaws",
+                    "website": "https://aws.amazon.com/"
+                },
+                {
+                    "name": "Terraform",
+                    "logo": "simple-icons:terraform",
+                    "website": "https://www.terraform.io/"
+                }
+            ]
+        },
+        {
             "company": "BitMEX",
             "job_title": "Senior IAM Solutions Engineer",
             "location": "Tokyo, Japan (Remote)",
@@ -11,12 +70,12 @@
             "website": "https://bitmex.com/",
             "details": [
                 "Owned Terraform-managed Okta infrastructure, driving architecture decisions across SSO, SAML, OIDC, and SCIM provisioning through ~90 merged pull requests and ~120 code reviews over a 15 month tenure.",
-                "Produced the identity-provider gap analysis (access certification, breakglass, IaC maturity, admin tooling) behind the security team's recommendation to retain Okta as the workforce identity provider.",
-                "Ran quarterly access-certification campaigns across cloud and Kubernetes (RBAC) environments, and replaced standing production admin access with just-in-time privileged access through approval-gated Okta Access Request breakglass catalogues, expanded from a limited proof of concept to 50+ items with automated or human-in-the-loop approval gates by criticality.",
                 "Built an internal fleet management platform and frontend (Go API, React SPA, OIDC/RBAC, Kubernetes/EKS) for North Pole Security's Santa binary-authorization agent with Airbnb's Rudolph sync backend.",
-                "Led a company-wide Mobile Device Management (MDM) re-architecture, migrating the entire device fleet to a new identity-integrated management model in 5 phases over ~6 weeks with zero business disruption, followed by a company-wide platform rebrand and communication rollout.",
+                "Ran quarterly access-certification campaigns across cloud and Kubernetes (RBAC) environments, and replaced standing production admin access with just-in-time privileged access through approval-gated Okta Access Request breakglass catalogues, expanded from a limited proof of concept to 50+ items with automated or human-in-the-loop approval gates by criticality.",
                 "Built fleet-wide governance for AI developer tooling (Claude Code), covering configuration management, credential lifecycle, and security guardrails. Resolved supply-chain and connectivity incidents same-day, and closed an AI-agent sensitive-data access risk within 3 days through identity-group-scoped connector controls, without disrupting a business-critical internal tool.",
-                "Engineered and presented an identity-provider-based (OAuth) API key issuance proof of concept for the internal LLM gateway (AWS Bedrock via LiteLLM), covering interactive and headless clients, as the foundation for adopting Okta's AI gateway and agent-identity features."
+                "Engineered and presented an identity-provider-based (OAuth) API key issuance proof of concept for the internal LLM gateway (AWS Bedrock via LiteLLM), covering interactive and headless clients, as the foundation for adopting Okta's AI gateway and agent-identity features.",
+                "Produced the identity-provider gap analysis (access certification, breakglass, IaC maturity, admin tooling) behind the security team's recommendation to retain Okta as the workforce identity provider.",
+                "Led a company-wide Mobile Device Management (MDM) re-architecture, migrating the entire device fleet to a new identity-integrated management model in 5 phases over ~6 weeks with zero business disruption, followed by a company-wide platform rebrand and communication rollout."
             ],
             "technologies": [
                 {
@@ -82,9 +141,9 @@
             "website": "https://www.hollowsouls.com/",
             "details": [
                 "Founded and run Hollow Souls as a one-person studio, owning every product end to end, from design and engineering through release, documentation, and support, across Unreal Engine tooling, native macOS software, web applications, and cloud infrastructure.",
-                "Shipped four commercial Unreal Engine products on Fab: Interactive Switches, a Blueprint-only lighting system with server-authoritative multiplayer replication, originally sold on the Unreal Engine Marketplace; Keystone Prefabs, a C++ editor plugin that brings nested, overridable prefabs and variants to Unreal Engine 5.7 and 5.8; and Handoff for UMG and Handoff for Slate, editor plugins that import Figma designs as Widget Blueprints or as Slate C++ and re-import design changes as a three-way merge that keeps the developer's work intact.",
                 "Launched the studio's landing site as a Next.js and React Three Fiber static export served from S3 through CloudFront, with a Lambda contact endpoint backed by SES, reCAPTCHA, and DynamoDB rate limiting, all declared in Terraform and deployed by GitHub Actions at an expected cost of about $0.55 a month.",
-                "Built and maintain the studio's software and cloud work alongside the Unreal products, including SwiftX, a native Swift port of a screenshot and file-sharing app for macOS, Animatic, a Rust desktop successor to AniDB O'Matic for Windows and Linux, the Japan Immigration Statistics Dashboard, and this serverless résumé platform on AWS."
+                "Built and maintain the studio's software and cloud work alongside the Unreal products, including SwiftX, a native Swift port of a screenshot and file-sharing app for macOS, Animatic, a Rust desktop successor to AniDB O'Matic for Windows and Linux, the Japan Immigration Statistics Dashboard, and this serverless résumé platform on AWS.",
+                "Shipped four commercial Unreal Engine products on Fab: Interactive Switches, a Blueprint-only lighting system with server-authoritative multiplayer replication, originally sold on the Unreal Engine Marketplace; Keystone Prefabs, a C++ editor plugin that brings nested, overridable prefabs and variants to Unreal Engine 5.7 and 5.8; and Handoff for UMG and Handoff for Slate, editor plugins that import Figma designs as Widget Blueprints or as Slate C++ and re-import design changes as a three-way merge that keeps the developer's work intact."
             ],
             "technologies": [
                 {
@@ -193,7 +252,8 @@
                             "logo": "simple-icons:linux",
                             "website": "https://www.linux.org/"
                         }
-                    ]
+                    ],
+                    "cvBullets": 2
                 },
                 {
                     "job_title": "IT Support Specialist II",
@@ -225,7 +285,8 @@
                             "logo": "simple-icons:linux",
                             "website": "https://www.linux.org/"
                         }
-                    ]
+                    ],
+                    "cvBullets": 1
                 }
             ]
         },
@@ -265,7 +326,8 @@
                     "logo": "simple-icons:microsoftsharepoint",
                     "website": "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration"
                 }
-            ]
+            ],
+            "cvBullets": 2
         },
         {
             "company": "Pythian",
