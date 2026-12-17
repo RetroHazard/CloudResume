@@ -10,9 +10,10 @@
             "logo": "./images/logos/companies/dotmural.png",
             "website": "https://dotmural.io/",
             "details": [
-                "Founded DotMural, a collaborative pixel-mural platform where anyone can paint a shared, ever-growing canvas for free or rent pixels to protect still artwork and publish animated GIFs, and own the venture end to end as sole developer, from product and design through payments, community policy, and operations.",
-                "Designed and built the full product: a real-time collaborative canvas, an in-browser drafting studio with image and GIF import, artist profiles, a leaderboard, shareable links, and community news.",
-                "Launched and operate the service on AWS, with secure account sign-in, Stripe-powered checkout for pixel rentals, and community reporting backed by staff moderation."
+                "Founded DotMural, a collaborative pixel-mural platform where anyone can paint a shared, ever-growing canvas for free or rent pixels to protect still artwork and publish animated GIFs, and own the venture end to end as sole developer, from product and design system through payments, community policy, and operations.",
+                "Architected the platform as a TypeScript monorepo of a Next.js frontend, a Fastify API with real-time WebSocket synchronization, and a shared package for the wire protocol and pricing rules, with Redis holding the live board and PostgreSQL owning accounts, reservations, and orders.",
+                "Built payments on Stripe so that only verified, provider-confirmed events grant pixel ownership, never a browser redirect, and sign-in on Amazon Cognito with Google federation and passkey-protected staff access.",
+                "Took the service to production on AWS (CloudFront and WAF in front of containerized services on ECS, with RDS, ElastiCache, S3, SES, and Rekognition-assisted moderation), with the AWS, Stripe, and Google Workspace configuration all codified in Terraform and every change gated on automated unit, integration, and Playwright end-to-end tests."
             ],
             "technologies": [
                 {
