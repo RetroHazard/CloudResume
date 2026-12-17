@@ -14,7 +14,7 @@
                 "Architected the platform as a TypeScript monorepo of a Next.js frontend, a Fastify API with real-time WebSocket synchronization, and a shared package for the wire protocol and pricing rules, with Redis holding the live board and PostgreSQL owning accounts, reservations, and orders.",
                 "Built payments on Stripe so that only verified, provider-confirmed events grant pixel ownership, never a browser redirect, and sign-in on Amazon Cognito with Google federation and passkey-protected staff access.",
                 "Took the service to production on AWS with a zero-trust edge: CloudFront and WAF are the only path in, reaching containerized ECS services through a private VPC origin with no public endpoint, backed by RDS PostgreSQL, ElastiCache, S3, SES, and Rekognition-assisted moderation.",
-                "Codified AWS, Stripe, and Google Workspace as isolated Terraform workspaces with separate state, and built a keyless CI/CD pipeline in which GitHub Actions assumes least-privilege plan and apply roles through OIDC, deploys only commits that pass unit, integration, and Playwright end-to-end suites, applies exactly the reviewer-approved saved plan, and smoke-tests the live edge after every release."
+                "Codified AWS, Stripe, and Google Workspace as isolated Terraform root modules, each with its own state, and built a keyless CI/CD pipeline in which GitHub Actions assumes least-privilege plan and apply roles through OIDC, deploys only commits that pass unit, integration, and Playwright end-to-end suites, applies exactly the reviewer-approved saved plan, and smoke-tests the live edge after every release."
             ],
             "technologies": [
                 {
