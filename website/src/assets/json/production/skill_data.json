@@ -270,28 +270,32 @@
             "category": "Workplace",
             "level": "75%",
             "logo": "logos:slack-icon",
-            "website": "https://slack.com/"
+            "website": "https://slack.com/",
+            "cv": false
         },
         {
             "name": "Google Workspace",
             "category": "Workplace",
             "level": "70%",
             "logo": "logos:google-workspace",
-            "website": "https://workspace.google.com/"
+            "website": "https://workspace.google.com/",
+            "cv": false
         },
         {
             "name": "Confluence",
             "category": "Workplace",
             "level": "60%",
             "logo": "logos:confluence",
-            "website": "https://www.atlassian.com/software/confluence"
+            "website": "https://www.atlassian.com/software/confluence",
+            "cv": false
         },
         {
             "name": "Jira",
             "category": "Workplace",
             "level": "60%",
             "logo": "logos:jira",
-            "website": "https://www.atlassian.com/software/jira"
+            "website": "https://www.atlassian.com/software/jira",
+            "cv": false
         },
         {
             "name": "Unreal Engine",
@@ -449,21 +453,24 @@
             "category": "Workplace",
             "level": "90%",
             "logo": "skill-icons:windows-dark",
-            "website": "https://www.microsoft.com/en-us/windows"
+            "website": "https://www.microsoft.com/en-us/windows",
+            "cv": false
         },
         {
             "name": "Linux",
             "category": "Workplace",
             "level": "70%",
             "logo": "skill-icons:linux-dark",
-            "website": "https://www.kernel.org/"
+            "website": "https://www.kernel.org/",
+            "cvCategory": "Platform"
         },
         {
             "name": "Microsoft 365",
             "category": "Workplace",
             "level": "60%",
             "logo": "selfhst:microsoft-365",
-            "website": "https://www.microsoft.com/en-us/microsoft-365"
+            "website": "https://www.microsoft.com/en-us/microsoft-365",
+            "cv": false
         },
         {
             "name": "Kali Linux",
@@ -477,7 +484,8 @@
             "category": "Workplace",
             "level": "80%",
             "logo": "skill-icons:apple-dark",
-            "website": "https://www.apple.com"
+            "website": "https://www.apple.com",
+            "cv": false
         }
     ],
     "target_skills": [
@@ -502,7 +510,7 @@
         { "name": "Zero Trust Security Architecture", "cvCategory": "Identity & Access" },
         { "name": "PKI / Certificate Lifecycle Management", "cvCategory": "Identity & Access" },
         { "name": "Endpoint Security & Mobile Device Management (MDM)", "cvCategory": "Security Operations" },
-        { "name": "Cloud Security (AWS)", "cvCategory": "Security Operations" },
+        { "name": "Cloud Security (AWS)", "cvCategory": "Cloud & Platform Engineering" },
         { "name": "Vulnerability Management", "cvCategory": "Security Operations" },
         { "name": "Access Governance & Certification (Least-Privilege Audits)", "cvCategory": "Identity & Access" },
         { "name": "Privileged Access Management (PAM) & Just-in-Time Access", "cvCategory": "Identity & Access" },
@@ -522,9 +530,12 @@
         { "name": "Risk Management", "cvCategory": "Security Operations" },
         { "name": "Agile & DevOps", "cv": false },
         { "name": "Regulatory & Compliance Controls", "cvCategory": "Security Operations" },
-        { "name": "CI/CD & Infrastructure as Code (OIDC, Keyless Deployment)" },
-        { "name": "Payments Integration & Webhook Processing" },
-        { "name": "Real-Time Systems (WebSockets)" },
+        {
+            "name": "CI/CD & Infrastructure as Code (OIDC, Keyless Deployment)",
+            "cvCategory": "Cloud & Platform Engineering"
+        },
+        { "name": "Payments Integration & Webhook Processing", "cvCategory": "Software Engineering" },
+        { "name": "Real-Time Systems (WebSockets)", "cvCategory": "Software Engineering" },
         { "name": "Trust & Safety / Content Moderation", "cv": false },
         { "name": "Product Ownership & Founding (0→1)", "cv": false }
     ],
