@@ -581,7 +581,8 @@ class PdfTests(unittest.TestCase):
         text = shown_text(self.pdf)
         name = text.find(self.model['name'])
         experience = text.find('EXPERIENCE')
-        first_company = text.find(self.model['experience'][0]['company'])
+        # Searched from the heading on: the summary may name the same company.
+        first_company = text.find(self.model['experience'][0]['company'], experience)
         education = text.find('EDUCATION')
         self.assertTrue(0 <= name < experience < first_company < education)
         self.assertIn(self.model['experience'][0]['roles'][0]['details'][0][:40], text)
