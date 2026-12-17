@@ -105,6 +105,13 @@
             "website": "https://github.com/features/actions"
         },
         {
+            "name": "Stripe",
+            "category": "Platform",
+            "level": "50%",
+            "logo": "logos:stripe",
+            "website": "https://stripe.com/"
+        },
+        {
             "name": "Helm",
             "category": "Platform",
             "level": "30%",
@@ -346,21 +353,49 @@
         {
             "name": "TypeScript",
             "category": "Development",
-            "level": "55%",
+            "level": "65%",
             "logo": "skill-icons:typescript",
             "website": "https://www.typescriptlang.org"
         },
         {
             "name": "Node.js",
             "category": "Development",
-            "level": "35%",
+            "level": "50%",
             "logo": "skill-icons:nodejs-dark",
             "website": "https://nodejs.org"
         },
         {
+            "name": "Fastify",
+            "category": "Development",
+            "level": "40%",
+            "logo": "simple-icons:fastify",
+            "website": "https://fastify.dev/"
+        },
+        {
+            "name": "PostgreSQL",
+            "category": "Development",
+            "level": "40%",
+            "logo": "skill-icons:postgresql-dark",
+            "website": "https://www.postgresql.org/"
+        },
+        {
+            "name": "Redis",
+            "category": "Development",
+            "level": "40%",
+            "logo": "skill-icons:redis-dark",
+            "website": "https://redis.io/"
+        },
+        {
+            "name": "Playwright",
+            "category": "Development",
+            "level": "40%",
+            "logo": "logos:playwright",
+            "website": "https://playwright.dev/"
+        },
+        {
             "name": "Next.js",
             "category": "Development",
-            "level": "55%",
+            "level": "65%",
             "logo": "skill-icons:nextjs-dark",
             "website": "https://nextjs.org/"
         },
@@ -486,7 +521,12 @@
         { "name": "Threat Mitigation", "cv": false },
         { "name": "Risk Management", "cvCategory": "Security Operations" },
         { "name": "Agile & DevOps", "cv": false },
-        { "name": "Regulatory & Compliance Controls", "cvCategory": "Security Operations" }
+        { "name": "Regulatory & Compliance Controls", "cvCategory": "Security Operations" },
+        { "name": "CI/CD & Infrastructure as Code (OIDC, Keyless Deployment)" },
+        { "name": "Payments Integration & Webhook Processing" },
+        { "name": "Real-Time Systems (WebSockets)" },
+        { "name": "Trust & Safety / Content Moderation" },
+        { "name": "Product Ownership & Founding (0→1)" }
     ],
     "soft_skills": [
         { "name": "Cross-Functional Stakeholder Communication" },
