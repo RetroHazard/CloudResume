@@ -11,9 +11,9 @@
             "logo": "./images/logos/companies/dotmural.png",
             "details": [
                 "Built a real-time collaborative pixel canvas on an unbounded world stored as sparse tiles, with an in-browser studio for drawing and placing still images and GIFs that keeps drafts local until publish, then streams accepted changes to every viewer over WebSockets.",
+                "Deployed to AWS behind CloudFront and WAF with no public origin, provisioned entirely in Terraform across AWS, Stripe, and Google Workspace, and released through a keyless GitHub Actions pipeline using OIDC-federated least-privilege roles, reviewer-approved plans, and post-deploy smoke tests.",
                 "Implemented free public painting alongside paid pixel rentals for protected still artwork and animated GIFs through Stripe Checkout, with ownership granted only by verified payment webhooks and pending and confirmed effects tracked separately.",
-                "Shipped community features including artist profiles, a leaderboard, shareable view and region links, a newsroom, and artwork reporting reviewed by staff with automated image scanning, behind Amazon Cognito sign-in with Google federation.",
-                "Deployed to AWS behind CloudFront and WAF with no public origin, provisioned entirely in Terraform across AWS, Stripe, and Google Workspace, and released through a keyless GitHub Actions pipeline using OIDC-federated least-privilege roles, reviewer-approved plans, and post-deploy smoke tests."
+                "Shipped community features including artist profiles, a leaderboard, shareable view and region links, a newsroom, and artwork reporting reviewed by staff with automated image scanning, behind Amazon Cognito sign-in with Google federation."
             ],
             "links": [
                 {
@@ -67,7 +67,7 @@
                     "website": "https://www.terraform.io/"
                 }
             ],
-            "cvBullets": 1
+            "cvBullets": 2
         },
         {
             "name": "Cloud Resume Challenge",
@@ -212,7 +212,8 @@
                     "website": "https://github.com"
                 }
             ],
-            "cvBullets": 1
+            "cvBullets": 1,
+            "cv": false
         },
         {
             "name": "Animatic",
@@ -278,7 +279,8 @@
                     "website": "https://github.com/features/actions"
                 }
             ],
-            "cvBullets": 1
+            "cvBullets": 1,
+            "cv": false
         },
         {
             "name": "Japan Immigration Statistics Dashboard",
