@@ -35,6 +35,21 @@
                     "website": "https://nextjs.org/"
                 },
                 {
+                    "name": "Fastify",
+                    "logo": "simple-icons:fastify",
+                    "website": "https://fastify.dev/"
+                },
+                {
+                    "name": "PostgreSQL",
+                    "logo": "simple-icons:postgresql",
+                    "website": "https://www.postgresql.org/"
+                },
+                {
+                    "name": "Redis",
+                    "logo": "simple-icons:redis",
+                    "website": "https://redis.io/"
+                },
+                {
                     "name": "Stripe",
                     "logo": "simple-icons:stripe",
                     "website": "https://stripe.com/"
@@ -43,6 +58,11 @@
                     "name": "AWS",
                     "logo": "simple-icons:amazonaws",
                     "website": "https://aws.amazon.com/"
+                },
+                {
+                    "name": "Terraform",
+                    "logo": "simple-icons:terraform",
+                    "website": "https://www.terraform.io/"
                 }
             ],
             "cvBullets": 1
