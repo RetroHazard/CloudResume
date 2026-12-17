@@ -57,7 +57,8 @@
                     "logo": "simple-icons:terraform",
                     "website": "https://www.terraform.io/"
                 }
-            ]
+            ],
+            "cvBullets": 4
         },
         {
             "company": "BitMEX",

@@ -525,8 +525,8 @@
         { "name": "CI/CD & Infrastructure as Code (OIDC, Keyless Deployment)" },
         { "name": "Payments Integration & Webhook Processing" },
         { "name": "Real-Time Systems (WebSockets)" },
-        { "name": "Trust & Safety / Content Moderation" },
-        { "name": "Product Ownership & Founding (0→1)" }
+        { "name": "Trust & Safety / Content Moderation", "cv": false },
+        { "name": "Product Ownership & Founding (0→1)", "cv": false }
     ],
     "soft_skills": [
         { "name": "Cross-Functional Stakeholder Communication" },
