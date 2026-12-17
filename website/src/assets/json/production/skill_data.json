@@ -221,7 +221,8 @@
             "category": "Platform",
             "level": "50%",
             "logo": "logos:dependabot",
-            "website": "https://docs.github.com/en/code-security/dependabot"
+            "website": "https://docs.github.com/en/code-security/dependabot",
+            "cv": false
         },
         {
             "name": "Grafana",
@@ -317,7 +318,8 @@
             "category": "Platform",
             "level": "50%",
             "logo": "simple-icons:perforce",
-            "website": "https://www.perforce.com/"
+            "website": "https://www.perforce.com/",
+            "cv": false
         },
         {
             "name": "Swift",
