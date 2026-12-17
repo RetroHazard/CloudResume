@@ -1,6 +1,53 @@
 {
     "Projects": [
         {
+            "name": "DotMural",
+            "company": "DotMural",
+            "category": "Full Stack",
+            "role": "Founder",
+            "size": "1",
+            "start": "2026",
+            "end": "NOW",
+            "logo": "./images/logos/companies/dotmural.png",
+            "details": [
+                "Built a real-time collaborative pixel canvas that grows as artists fill it, with free public painting, paid pixel rentals that protect still artwork or publish animated GIFs, and an in-browser studio for drawing, importing, and placing images before publishing.",
+                "Shipped community features including artist profiles, a leaderboard, shareable view and region links, news, and artwork reporting with staff review, hosted on AWS with Stripe checkout and account sign-in."
+            ],
+            "links": [
+                {
+                    "link": [
+                        {
+                            "website": "https://dotmural.io/",
+                            "icon": "fa6-solid:globe"
+                        }
+                    ]
+                }
+            ],
+            "technologies": [
+                {
+                    "name": "TypeScript",
+                    "logo": "simple-icons:typescript",
+                    "website": "https://www.typescriptlang.org/"
+                },
+                {
+                    "name": "Next.js",
+                    "logo": "simple-icons:nextdotjs",
+                    "website": "https://nextjs.org/"
+                },
+                {
+                    "name": "Stripe",
+                    "logo": "simple-icons:stripe",
+                    "website": "https://stripe.com/"
+                },
+                {
+                    "name": "AWS",
+                    "logo": "simple-icons:amazonaws",
+                    "website": "https://aws.amazon.com/"
+                }
+            ],
+            "cvBullets": 1
+        },
+        {
             "name": "Cloud Resume Challenge",
             "company": "Hollow Souls",
             "category": "Full Stack",

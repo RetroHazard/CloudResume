@@ -1,6 +1,43 @@
 {
     "Experience": [
         {
+            "company": "DotMural",
+            "job_title": "Founder",
+            "location": "Tokyo, Japan",
+            "type": "Self-Employed",
+            "start": "2026-07",
+            "end": "---",
+            "logo": "./images/logos/companies/dotmural.png",
+            "website": "https://dotmural.io/",
+            "details": [
+                "Founded DotMural, a collaborative pixel-mural platform where anyone can paint a shared, ever-growing canvas for free or rent pixels to protect still artwork and publish animated GIFs, and own the venture end to end as sole developer, from product and design through payments, community policy, and operations.",
+                "Designed and built the full product: a real-time collaborative canvas, an in-browser drafting studio with image and GIF import, artist profiles, a leaderboard, shareable links, and community news.",
+                "Launched and operate the service on AWS, with secure account sign-in, Stripe-powered checkout for pixel rentals, and community reporting backed by staff moderation."
+            ],
+            "technologies": [
+                {
+                    "name": "TypeScript",
+                    "logo": "simple-icons:typescript",
+                    "website": "https://www.typescriptlang.org/"
+                },
+                {
+                    "name": "Next.js",
+                    "logo": "simple-icons:nextdotjs",
+                    "website": "https://nextjs.org/"
+                },
+                {
+                    "name": "Stripe",
+                    "logo": "simple-icons:stripe",
+                    "website": "https://stripe.com/"
+                },
+                {
+                    "name": "AWS",
+                    "logo": "simple-icons:amazonaws",
+                    "website": "https://aws.amazon.com/"
+                }
+            ]
+        },
+        {
             "company": "BitMEX",
             "job_title": "Senior IAM Solutions Engineer",
             "location": "Tokyo, Japan (Remote)",
