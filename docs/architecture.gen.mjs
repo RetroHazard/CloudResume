@@ -1,7 +1,7 @@
 // Generates the CloudResume architecture diagram (static SVG, no JS at runtime).
 // Run: node architecture.gen.mjs > architecture.svg
 //
-// The README embeds PNG renders rather than the SVG, because GitHub serves raw .svg as
+// The README links PNG renders alongside the SVG, because GitHub serves raw .svg as
 // text/plain with nosniff. Regenerate both after any change here — they are 2x renders of
 // the viewBox, and the dark one comes from emulating prefers-color-scheme rather than a
 // separate stylesheet:
