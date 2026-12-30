@@ -94,7 +94,7 @@ function add(...a) { const n = mknode(...a); N[n.id] = n; return n; }
 // ---- layout ----------------------------------------------------------------
 // Row A (y=260): request-flow entry
 add('visitor', 90, 260, 'Visitor', 'browser', 'client', 'user', 50);
-add('r53', 260, 260, 'Route 53', 'DNS · DNSSEC', 'edge', 'globe');
+add('r53', 260, 260, 'Route 53', 'DNS · hosted zone', 'edge', 'globe');
 add('waf', 470, 140, 'WAF', 'managed rules', 'security', 'shield', 46);
 add('cf', 470, 260, 'CloudFront', 'OAC · signed /files/*', 'edge', 'cloud');
 add('apigw', 470, 400, 'API Gateway', 'EDGE · custom domain', 'edge', 'door', B, 'throttle 10/20 · 2/5');
