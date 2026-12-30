@@ -53,17 +53,16 @@ from a workflow. See [`docs/cv-contact.md`](docs/cv-contact.md).
 ## Architectural Overview
 
 **Earlier architectural revisions can be found within the published article, linked above.**
-The diagram below tracks the current infrastructure and is maintained in this repo as
-[`docs/architecture.svg`](docs/architecture.svg), generated from
-[`docs/architecture.gen.mjs`](docs/architecture.gen.mjs) (`node docs/architecture.gen.mjs > docs/architecture.svg`,
-no dependencies) so it stays in sync with Terraform instead of a separate design file. It's embedded below as PNG
-renders of that SVG, since GitHub serves raw `.svg` files as `text/plain` with `nosniff` set, which keeps browsers
-from displaying them through a plain `<img>` reference.
+The diagram below shows the current infrastructure and deployment pipeline. It is maintained in
+Lucidchart and exported to [`docs/architecture-lucid.png`](docs/architecture-lucid.png), so it needs a
+fresh export whenever the architecture changes.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
-  <img alt="Current Architectural Version" src="docs/architecture-light.png">
-</picture>
+![Current Architectural Version](docs/architecture-lucid.png)
+
+A simpler version generated from code is also kept in this repo:
+[`docs/architecture.svg`](docs/architecture.svg), built by
+[`docs/architecture.gen.mjs`](docs/architecture.gen.mjs) (`node docs/architecture.gen.mjs > docs/architecture.svg`,
+no dependencies), with [light](docs/architecture-light.png) and [dark](docs/architecture-dark.png) PNG renders.
 
 The CV download is the one request path that is not a plain static fetch — it goes through a signed
 CloudFront URL minted per click, which also gives it a download counter. See
