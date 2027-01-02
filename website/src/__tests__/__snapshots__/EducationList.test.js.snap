@@ -32,7 +32,7 @@ exports[`EducationList Component > matches snapshot 1`] = `
             <span
               aria-hidden="true"
               class="inline-grid shrink-0 place-items-center rounded-full font-heading font-extrabold"
-              style="width: 1.9rem; height: 1.9rem; font-size: 0.9rem; color: rgb(7, 19, 25); background: rgb(46, 224, 138); box-shadow: 0 0 0 3px #2ee08a22;"
+              style="width: 1.9rem; height: 1.9rem; font-size: 0.9rem; color: rgb(7, 19, 25); background: rgb(46, 224, 138); box-shadow: rgba(46, 224, 138, 0.133) 0px 0px 0px 3px;"
             >
               S
             </span>
