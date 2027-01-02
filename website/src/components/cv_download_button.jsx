@@ -6,7 +6,7 @@ import { apiGet } from '../utils/apiClient';
 // A button rather than an anchor: there is no longer a static URL to put in href. The CV
 // sits behind CloudFront's trusted_key_groups, so the only working link is one minted per
 // click by GET /download, and an <a href='#'> would announce as a link that goes nowhere.
-function CvDownloadButton() {
+function CvDownloadButton({ className = 'w-fit' }) {
     const [status, setStatus] = useState('idle');
     const visitorId = useVisitorId();
 
@@ -38,19 +38,19 @@ function CvDownloadButton() {
     };
 
     return (
-        <div className='flex flex-col gap-1'>
+        <div className='flex w-full flex-col items-center gap-1'>
             <button
                 type='button'
                 onClick={handleClick}
                 disabled={status === 'issuing'}
                 aria-busy={status === 'issuing'}
-                className='ticket-button w-fit disabled:cursor-not-allowed disabled:opacity-60'
+                className={`ticket-button ${className} disabled:cursor-not-allowed disabled:opacity-60`}
             >
                 <iconify-icon icon='fa6-solid:ticket' aria-hidden='true' />
                 {status === 'issuing' ? 'Issuing Ticket…' : 'Download CV — Ticket'}
             </button>
             {status === 'error' && (
-                <p role='alert' className='font-mono text-xs text-content-accent'>
+                <p role='alert' className='text-center font-mono text-xs text-content-accent'>
                     Ticket machine offline — please try again.
                 </p>
             )}

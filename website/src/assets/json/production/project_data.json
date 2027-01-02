@@ -1,6 +1,75 @@
 {
     "Projects": [
         {
+            "name": "DotMural",
+            "company": "DotMural",
+            "category": "Full Stack",
+            "role": "Founder",
+            "size": "1",
+            "start": "2026",
+            "end": "NOW",
+            "logo": "./images/logos/companies/dotmural.png",
+            "details": [
+                "Built a real-time collaborative pixel canvas on an unbounded world stored as sparse tiles, with a studio designed for desktop, phones, and tablets that keeps drawing and edits local until publish, screens imported images and GIFs before placement, streams accepted changes to every viewer over WebSockets, and replays the board's history as a timelapse.",
+                "Deployed to AWS behind CloudFront and WAF with no public origin, provisioned entirely in Terraform across AWS, Stripe, and Google Workspace, and released through a keyless GitHub Actions pipeline using OIDC-federated least-privilege roles, approved plans, and post-deploy smoke tests.",
+                "Implemented free public painting alongside paid pixel rentals and recurring memberships through Stripe, with ownership granted only by verified webhooks, missed events recovered automatically, and regional cancellation and refund rules handled in the billing logic.",
+                "Built community features including artist profiles, a leaderboard, a referral programme with profile awards, in-app notifications, and moderation with staff review, automated image scanning, removal appeals, and restorable copyright takedowns."
+            ],
+            "links": [
+                {
+                    "link": [
+                        {
+                            "website": "https://dotmural.io/",
+                            "icon": "fa6-solid:globe"
+                        }
+                    ]
+                }
+            ],
+            "technologies": [
+                {
+                    "name": "TypeScript",
+                    "logo": "simple-icons:typescript",
+                    "website": "https://www.typescriptlang.org/"
+                },
+                {
+                    "name": "Next.js",
+                    "logo": "simple-icons:nextdotjs",
+                    "website": "https://nextjs.org/"
+                },
+                {
+                    "name": "Fastify",
+                    "logo": "simple-icons:fastify",
+                    "website": "https://fastify.dev/"
+                },
+                {
+                    "name": "PostgreSQL",
+                    "logo": "simple-icons:postgresql",
+                    "website": "https://www.postgresql.org/"
+                },
+                {
+                    "name": "Redis",
+                    "logo": "simple-icons:redis",
+                    "website": "https://redis.io/"
+                },
+                {
+                    "name": "Stripe",
+                    "logo": "simple-icons:stripe",
+                    "website": "https://stripe.com/"
+                },
+                {
+                    "name": "AWS",
+                    "logo": "simple-icons:amazonaws",
+                    "website": "https://aws.amazon.com/"
+                },
+                {
+                    "name": "Terraform",
+                    "logo": "simple-icons:terraform",
+                    "website": "https://www.terraform.io/"
+                }
+            ],
+            "cvBullets": 2
+        },
+        {
             "name": "Cloud Resume Challenge",
             "company": "Hollow Souls",
             "category": "Full Stack",
@@ -143,7 +212,8 @@
                     "website": "https://github.com"
                 }
             ],
-            "cvBullets": 1
+            "cvBullets": 1,
+            "cv": false
         },
         {
             "name": "Animatic",
@@ -209,7 +279,8 @@
                     "website": "https://github.com/features/actions"
                 }
             ],
-            "cvBullets": 1
+            "cvBullets": 1,
+            "cv": false
         },
         {
             "name": "Japan Immigration Statistics Dashboard",
