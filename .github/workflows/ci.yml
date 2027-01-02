@@ -409,7 +409,7 @@ jobs:
       # `pnpm preview` pins --port 5173 because vite preview defaults to 4173
       # while cypress.config.js targets 5173.
       - name: Run Cypress against the preview build
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v6
+        uses: cypress-io/github-action@ff1bfba8c015f37c569bbd298653c288a1914cb6 # v6
         with:
           working-directory: website
           install: false
@@ -898,7 +898,7 @@ jobs:
         run: pnpm build-prod
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           aws-region: ${{ vars.AWS_TF_DEPLOYMENT_REGION }}
           role-to-assume: ${{ secrets.AWS_S3_OIDC_ROLE }}
@@ -1076,7 +1076,7 @@ jobs:
       # Both secrets are registered, so Actions masks them in the run banner
       # Cypress prints on start.
       - name: Smoke test production
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v6
+        uses: cypress-io/github-action@ff1bfba8c015f37c569bbd298653c288a1914cb6 # v6
         with:
           working-directory: website
           install: false
