@@ -8,7 +8,7 @@ exports[`CertificationList Component > matches snapshot 1`] = `
     <div
       class="group relative flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-colors hover:border-neon/40"
       data-reveal=""
-      style="opacity: 0; transform: translateY(14px);"
+      style="opacity: 0.001; transform: translateY(14px);"
     >
       <div
         class="h-1 w-full"
@@ -53,7 +53,7 @@ exports[`CertificationList Component > matches snapshot 1`] = `
             <span
               aria-hidden="true"
               class="inline-grid shrink-0 place-items-center rounded-full font-heading font-extrabold"
-              style="width: 1.4rem; height: 1.4rem; font-size: 0.68rem; color: rgb(7, 19, 25); background: rgb(46, 224, 138); box-shadow: 0 0 0 3px #2ee08a22;"
+              style="width: 1.4rem; height: 1.4rem; font-size: 0.68rem; color: rgb(7, 19, 25); background: rgb(46, 224, 138); box-shadow: rgba(46, 224, 138, 0.133) 0px 0px 0px 3px;"
             >
               S
             </span>
