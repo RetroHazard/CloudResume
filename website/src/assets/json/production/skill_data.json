@@ -536,6 +536,7 @@
             "name": "CI/CD & Infrastructure as Code (OIDC, Keyless Deployment)",
             "cvCategory": "Cloud & Platform Engineering"
         },
+        { "name": "Site Reliability Engineering (SLOs, Load Testing)", "cvCategory": "Cloud & Platform Engineering" },
         { "name": "Payments Integration & Webhook Processing", "cvCategory": "Software Engineering" },
         { "name": "Real-Time Systems (WebSockets)", "cvCategory": "Software Engineering" },
         { "name": "Trust & Safety / Content Moderation", "cv": false },
